@@ -1,7 +1,7 @@
 # 我的專屬番茄鐘
 
 ## 網站網址
-https://你的GitHub帳號.github.io/pomodoro-demo/
+https://jingen-26.github.io/pomodoro-demo/
 
 ## 修改內容
 1. 將原本英文介面改為繁體中文。
